@@ -1,0 +1,5 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <style name="Theme.AudioConverter" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#10131A</item>
+    </style>
+</resources>

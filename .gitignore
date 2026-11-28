@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+
+# Propriedades locais (caminhos de SDK por máquina — não versionar)
+local.properties
+
+# IDE / Android Studio
+*.iml
+.idea/
+captures/
+
+# Kotlin (dados de sessão do compilador)
+.kotlin/
+
+# NDK / builds nativos
+.externalNativeBuild/
+.cxx/
+
+# Chaves de assinatura — NUNCA versionar
+*.jks
+*.keystore
+keystore.properties
+
+# Sistema
+.DS_Store
